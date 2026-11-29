@@ -765,17 +765,18 @@ const WORK_ENTRIES = [
     period: "’26/10–Current",
     heading: "Built an engine and shipped a strategy game to every screen",
     description:
-      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play with cross-play online battles. It reached over 400 players in its first month.",
+      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play with cross-play online battles. It reached over 400 players in its first month, then charted at No. 61 in Strategy on the Mac App Store.",
     metaDescription:
       "Explore Hyun Seo's Frontline Zero, an isometric real-time strategy game built on a custom deterministic engine and shipped across web, iOS, and Android.",
     highlights: [
       "Designed and built Frontline Zero end to end: game design, art direction, interface, engine, online infrastructure, and store releases, from first commit to three platforms in about two months.",
       "Reached over 400 players in the first month after release, across the web, the App Store, and Google Play.",
+      "Charted at No. 61 in Strategy on the Mac App Store six weeks after release: a one-person game ranked alongside titles from established studios.",
       "Wrote webrts, a dependency-free TypeScript RTS engine with a deterministic simulation that makes lockstep cross-play possible between browsers, phones, tablets, and computers.",
       "Designed touch controls from scratch so a dense strategy interface works on a phone, and cut decoded sprite memory from 1.1 GB to about 330 MB so the game runs on low-end devices.",
     ],
     detailIntro:
-      "Frontline Zero is my own studio project under 556 Games: a classic isometric real-time strategy game of modern war, Ukraine against Russia. I designed and built it end to end, from the engine underneath it to the store listings on top, and released it on the web, on iPhone, iPad, and Mac, and on Android in about two months. It went public in mid-October 2026, and in its first month it reached over 400 players.",
+      "Frontline Zero is my own studio project under 556 Games: a classic isometric real-time strategy game of modern war, Ukraine against Russia. I designed and built it end to end, from the engine underneath it to the store listings on top, and released it on the web, on iPhone, iPad, and Mac, and on Android in about two months. It went public in mid-October 2026, and in its first month it reached over 400 players. Six weeks after release it was on the Mac App Store’s Strategy chart at No. 61.",
     detailMetaDescription:
       "Case study on Frontline Zero: game design, a deterministic TypeScript RTS engine, lockstep cross-play, touch controls, and shipping across platforms as one person.",
     detailSections: [
@@ -876,6 +877,18 @@ const WORK_ENTRIES = [
         body: [
           "I treated the game as a product to package, not just a build to upload. Its original soundtrack is released as its own album, Frontline Zero (Original Game Soundtrack), distributed through RouteNote.",
           "Every place the game lives is kept in sync: the free-to-play website, the App Store, Google Play, itch.io, ModDB and IndieDB, a YouTube channel, a Discord community, and a Fandom wiki. They share the same descriptions, art, and facts, so search engines and AI assistants pick up one consistent picture of the game and can send people straight to a place to play it.",
+          "Players found it. In late November 2026, six weeks after release, Frontline Zero charted at No. 61 in Strategy on the Mac App Store, two places above Frostpunk. One person made it, and it sat on the same chart as games from full studios.",
+        ],
+        mediaCards: [
+          {
+            title: "No. 61 in Strategy",
+            src: "/assets/work/frontline-zero-mac-app-store-chart.jpg",
+            alt: "Frontline Zero’s Mac App Store page showing it at number 61 on the Strategy chart.",
+            width: 1700,
+            height: 956,
+            subtitleLink: "https://apps.apple.com/us/app/frontline-zero/id6824570571",
+            subtitleLinkTitle: "View on the App Store",
+          },
         ],
       },
       {
