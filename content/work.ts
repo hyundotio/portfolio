@@ -882,8 +882,8 @@ const WORK_ENTRIES = [
         mediaCards: [
           {
             title: "No. 61 in Strategy",
-            src: "/assets/work/frontline-zero-mac-app-store-chart.jpg",
-            alt: "Frontline Zero’s Mac App Store page showing it at number 61 on the Strategy chart.",
+            src: "/assets/work/frontline-zero-mac-app-store-rank.jpg",
+            alt: "Frontline Zero’s Mac App Store page with the chart position, number 61 in Strategy, highlighted.",
             width: 1700,
             height: 956,
             subtitleLink: "https://apps.apple.com/us/app/frontline-zero/id6824570571",
