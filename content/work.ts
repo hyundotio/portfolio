@@ -765,18 +765,18 @@ const WORK_ENTRIES = [
     period: "’26/10–Current",
     heading: "Built an engine and shipped a strategy game to every screen",
     description:
-      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play with cross-play online battles. It reached over 400 players in its first month, then climbed to No. 32 in Strategy on the Mac App Store and onto the iPhone Strategy chart.",
+      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play with cross-play online battles. It reached over 1,000 players within eight weeks of release, and climbed to No. 32 in Strategy on the Mac App Store and onto the iPhone Strategy chart.",
     metaDescription:
       "Explore Hyun Seo's Frontline Zero, an isometric real-time strategy game built on a custom deterministic engine and shipped across web, iOS, and Android.",
     highlights: [
       "Designed and built Frontline Zero end to end: game design, art direction, interface, engine, online infrastructure, and store releases, from first commit to three platforms in about two months.",
-      "Reached over 400 players in the first month after release, across the web, the App Store, and Google Play.",
+      "Reached over 400 players in the first month after release and over 1,000 within eight weeks, across the web, the App Store, and Google Play.",
       "Climbed to No. 32 in Strategy on the Mac App Store within seven weeks of release, a few places behind Civilization VI and Total War: EMPIRE and ahead of XCOM 2, then charted on iPhone at No. 179 in Strategy.",
       "Wrote webrts, a dependency-free TypeScript RTS engine with a deterministic simulation that makes lockstep cross-play possible between browsers, phones, tablets, and computers.",
       "Designed touch controls from scratch so a dense strategy interface works on a phone, and cut decoded sprite memory from 1.1 GB to about 330 MB so the game runs on low-end devices.",
     ],
     detailIntro:
-      "Frontline Zero is my own studio project under 556 Games: a classic isometric real-time strategy game of modern war, Ukraine against Russia. I designed and built it end to end, from the engine underneath it to the store listings on top, and released it on the web, on iPhone, iPad, and Mac, and on Android in about two months. It went public in mid-October 2026, and in its first month it reached over 400 players. By the end of November it had climbed the Mac App Store’s Strategy chart to No. 32, and in early December it charted on iPhone too.",
+      "Frontline Zero is my own studio project under 556 Games: a classic isometric real-time strategy game of modern war, Ukraine against Russia. I designed and built it end to end, from the engine underneath it to the store listings on top, and released it on the web, on iPhone, iPad, and Mac, and on Android in about two months. It went public in mid-October 2026, and in its first month it reached over 400 players. By the end of November it had climbed the Mac App Store’s Strategy chart to No. 32, and in early December it charted on iPhone too and passed 1,000 players.",
     detailMetaDescription:
       "Case study on Frontline Zero: game design, a deterministic TypeScript RTS engine, lockstep cross-play, touch controls, and shipping across platforms as one person.",
     detailSections: [
