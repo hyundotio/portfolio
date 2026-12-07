@@ -770,7 +770,7 @@ const WORK_ENTRIES = [
       "Explore Hyun Seo's Frontline Zero, an isometric real-time strategy game built on a custom deterministic engine and shipped across web, iOS, and Android.",
     highlights: [
       "Designed and built Frontline Zero end to end: game design, art direction, interface, engine, online infrastructure, and store releases, from first commit to three platforms in about two months.",
-      "Reached over 400 players in the first month after release and over 1,000 within eight weeks, across the web, the App Store, and Google Play.",
+      "Reached over 400 players in the first month after release and over 1,000 within eight weeks, across the web, the App Store, and Google Play. Making the Android version free to download lifted daily sign-ups more than fivefold.",
       "Climbed to No. 32 in Strategy on the Mac App Store within seven weeks of release, a few places behind Civilization VI and Total War: EMPIRE and ahead of XCOM 2, then charted on iPhone at No. 179 in Strategy.",
       "Wrote webrts, a dependency-free TypeScript RTS engine with a deterministic simulation that makes lockstep cross-play possible between browsers, phones, tablets, and computers.",
       "Designed touch controls from scratch so a dense strategy interface works on a phone, and cut decoded sprite memory from 1.1 GB to about 330 MB so the game runs on low-end devices.",
@@ -878,6 +878,7 @@ const WORK_ENTRIES = [
           "I treated the game as a product to package, not just a build to upload. Its original soundtrack is released as its own album, Frontline Zero (Original Game Soundtrack), distributed through RouteNote.",
           "Every place the game lives is kept in sync: the free-to-play website, the App Store, Google Play, itch.io, ModDB and IndieDB, a YouTube channel, a Discord community, and a Fandom wiki. They share the same descriptions, art, and facts, so search engines and AI assistants pick up one consistent picture of the game and can send people straight to a place to play it.",
           "Players found it. Six weeks after release, Frontline Zero charted at No. 61 in Strategy on the Mac App Store. A few days later, at the end of November 2026, it had climbed to No. 32, a few places behind Civilization VI and Total War: EMPIRE and ahead of XCOM 2. In early December it charted on iPhone as well, at No. 179 in Strategy, next to Planescape: Torment and The Total War Mobile Collection. One person made it, and it sat on the same charts as games from full studios.",
+          "The biggest jump came from a pricing decision. On November 27 I made the Android version free to download, and sign-ups went from about 10 a day to about 55, more than five times the rate. Registered accounts passed 1,000 on December 7, eight weeks after release.",
         ],
         mediaCards: [
           {
@@ -898,13 +899,21 @@ const WORK_ENTRIES = [
             subtitleLink: "https://apps.apple.com/us/app/frontline-zero/id6824570571",
             subtitleLinkTitle: "View on the App Store",
           },
+          {
+            title: "1,018 registered accounts",
+            src: "/assets/work/frontline-zero-accounts-1018.jpg",
+            alt: "Line chart of Frontline Zero’s cumulative registered accounts from October 14 to December 7, 2026. Growth is steady at about 10 sign-ups a day until November 27, when the Android version became free to download, then rises to about 55 a day and reaches 1,018.",
+            width: 1700,
+            height: 956,
+            subtitle: "Cumulative sign-ups, from the game’s account database.",
+          },
         ],
       },
       {
         title: "Why the work mattered",
         body: [
           "Frontline Zero is the most direct test of how I like to work: product thinking, interface design, and engineering held together by one person, with AI agents extending what that person can build. It put a deep, systems-heavy game in front of real players on every major screen in a matter of weeks, and more than 400 of them played it in the first month.",
-          "It is also a project with a purpose beyond the work. Ten percent of profit goes every year to humanitarian aid for civilians affected by the war, through UNITED24.",
+          "It is also a project with a purpose beyond the work. Ten percent of profit goes every year to medical aid through Doctors Without Borders (MSF).",
         ],
       },
     ],
