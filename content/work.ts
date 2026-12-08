@@ -784,7 +784,7 @@ const WORK_ENTRIES = [
         title: "The game",
         body: [
           "Players build a base, take the towns, factories, and oil that pay for the war, and win the sky before they move on the ground. Cheap FPV drones hunt anything left in the open. Jammers bring them down, fiber-optic drones ignore the jamming, and guns, interceptor drones, and SAMs are the hard counter. Every army has to answer one question: what covers me from above?",
-          "Both sides are playable and deliberately asymmetric. Ukraine leans on precision, dispersion, and adaptation; Russia on mass, firepower, and fortification. Twelve battle maps, each in spring and winter, have their own oil and sector layouts, and players can build and share their own maps. Real vehicles and weapons appear by name, every person in the game is fictional, and there is no gore.",
+          "Both sides are playable and deliberately asymmetric. Ukraine leans on precision, dispersion, and adaptation; Russia on mass, firepower, and fortification. Twelve battle maps, each in spring and winter, have their own oil and sector layouts, and players can build and share their own maps.",
         ],
         mediaCards: [
           {
