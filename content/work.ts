@@ -765,7 +765,7 @@ const WORK_ENTRIES = [
     period: "’26/10–Current",
     heading: "Built an engine and shipped a strategy game to every screen",
     description:
-      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play with cross-play online battles. It reached over 1,000 players within eight weeks of release, and climbed to No. 32 in Strategy on the Mac App Store and onto the iPhone Strategy chart.",
+      "Frontline Zero is an isometric real-time strategy game set in the Russia–Ukraine war, where drones, jammers, and air defense decide every fight. I designed and built it end to end, from my own browser engine to the store pages, and shipped it on the web, the App Store, and Google Play in eleven languages, with cross-play online battles. It reached over 1,000 players within eight weeks of release, and climbed to No. 32 in Strategy on the Mac App Store and onto the iPhone Strategy chart.",
     metaDescription:
       "Explore Hyun Seo's Frontline Zero, an isometric real-time strategy game built on a custom deterministic engine and shipped across web, iOS, and Android.",
     highlights: [
@@ -774,11 +774,12 @@ const WORK_ENTRIES = [
       "Climbed to No. 32 in Strategy on the Mac App Store within seven weeks of release, a few places behind Civilization VI and Total War: EMPIRE and ahead of XCOM 2, then charted on iPhone at No. 179 in Strategy.",
       "Wrote webrts, a dependency-free TypeScript RTS engine with a deterministic simulation that makes lockstep cross-play possible between browsers, phones, tablets, and computers.",
       "Designed touch controls from scratch so a dense strategy interface works on a phone, and cut decoded sprite memory from 1.1 GB to about 330 MB so the game runs on low-end devices.",
+      "Localized the game into eleven languages in one release, including Korean, Japanese, Chinese, Russian, and Ukrainian, through an AI translation pipeline with blind review, and built the system so a missing translation fails the tests.",
     ],
     detailIntro:
       "Frontline Zero is my own studio project under 556 Games: a classic isometric real-time strategy game of modern war, Ukraine against Russia. I designed and built it end to end, from the engine underneath it to the store listings on top, and released it on the web, on iPhone, iPad, and Mac, and on Android in about two months. It went public in mid-October 2026, and in its first month it reached over 400 players. By the end of November it had climbed the Mac App Store’s Strategy chart to No. 32, and in early December it charted on iPhone too and passed 1,000 players.",
     detailMetaDescription:
-      "Case study on Frontline Zero: game design, a deterministic TypeScript RTS engine, lockstep cross-play, touch controls, and shipping across platforms as one person.",
+      "Case study on Frontline Zero: game design, a deterministic TypeScript RTS engine, lockstep cross-play, touch controls, localization into eleven languages, and shipping across platforms as one person.",
     detailSections: [
       {
         title: "The game",
@@ -861,6 +862,14 @@ const WORK_ENTRIES = [
             subtitleLink: "https://apps.apple.com/us/app/frontline-zero/id6824570571",
             subtitleLinkTitle: "View on the App Store",
           },
+        ],
+      },
+      {
+        title: "Eleven languages",
+        body: [
+          "In December 2026 I brought Frontline Zero to eleven languages in a single release: English, Latin American Spanish, French, German, Brazilian Portuguese, Russian, Ukrainian, Simplified and Traditional Chinese, Korean, and Japanese. Each one covers about 5,000 strings and 22,000 words: every menu, the HUD, the handbook, the missions, and the online screens.",
+          "The translation ran as an AI pipeline. Claude Fable translated each language by meaning, the way a player of that language would say it, rather than word for word. A separate blind session, which had not seen how the first pass was made, then read each translation against the English and flagged anything that did not mean the same thing. As a native Korean speaker, I reviewed the Korean myself and spot-checked the Russian and Ukrainian.",
+          "I built the system so it cannot quietly fall behind. The English in the code is the key, a tool reads everything to translate straight out of the code, and the test suite fails on any missing or outdated translation. The layout is the same in every language: the font never shrinks and no box grows, so a translation that does not fit is rewritten shorter, the way that language abbreviates. Both announcers were recorded in every language, each line checked by transcribing it back, and the store listings, screenshots, and trailers were made again in each language.",
         ],
       },
       {
