@@ -871,6 +871,16 @@ const WORK_ENTRIES = [
           "The translation ran as an AI pipeline. Claude Fable translated each language by meaning, the way a player of that language would say it, rather than word for word. A separate blind session, which had not seen how the first pass was made, then read each translation against the English and flagged anything that did not mean the same thing. As a native Korean speaker, I reviewed the Korean myself and spot-checked the Russian and Ukrainian.",
           "I built the system so it cannot quietly fall behind. The English in the code is the key, a tool reads everything to translate straight out of the code, and the test suite fails on any missing or outdated translation. The layout is the same in every language: the font never shrinks and no box grows, so a translation that does not fit is rewritten shorter, the way that language abbreviates. Both announcers were recorded in every language, each line checked by transcribing it back, and the store listings, screenshots, and trailers were made again in each language.",
         ],
+        mediaCards: [
+          {
+            title: "One handbook page in eleven languages",
+            src: "/assets/work/frontline-zero-languages.webp",
+            alt: "Animation cycling through the same Frontline Zero handbook page, the Advanced Tank, in English, Latin American Spanish, French, German, Brazilian Portuguese, Russian, Ukrainian, Simplified Chinese, Traditional Chinese, Korean, and Japanese, with the layout unchanged in each.",
+            width: 1600,
+            height: 900,
+            subtitle: "The same layout in every language, from the iPad store screenshots.",
+          },
+        ],
       },
       {
         title: "Shipping as one person",
